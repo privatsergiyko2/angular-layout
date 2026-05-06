@@ -1,0 +1,37 @@
+.hero {
+  padding-top: 120px;
+  padding-left: 10%;
+  padding-right: 10%;
+
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+
+  &__country {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 145%;
+    letter-spacing: 1px;
+  }
+
+  &__title {
+    max-width: 689px;
+    font-size: 56px;
+    line-height: 1.45;
+    font-weight: 400;
+  }
+
+
+  &__subtext {
+    width: 487px;
+    height: 62px;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 145%;
+    opacity: 0.7;
+    color: #000000;
+  }
+}

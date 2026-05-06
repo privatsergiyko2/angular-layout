@@ -1,0 +1,55 @@
+.advantages {
+  padding: 130px 80px;
+
+
+  &__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 100px;
+    justify-items: center;
+    padding: 40px 0;
+  }
+
+
+  &__card {
+    max-width: 312px;
+    max-height: 207px;
+    opacity: 1;
+  }
+
+
+  &__facilities {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.45;
+    letter-spacing: 1px;
+    text-align: center;
+    color: #000000;
+  }
+
+  &__title {
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 155%;
+    text-align: center;
+  }
+
+
+  &__text {
+    opacity: 0.8;
+    margin: 0 auto;
+    line-height: 1.6;
+    font-size: 16px;
+    column-count: 1;
+    column-gap: 20px;
+    text-align: justify;
+  }
+
+
+  &__icon {
+    width: 64px;
+    height: 64px;
+    opacity: 1;
+    border-width: 1px;
+  }
+}

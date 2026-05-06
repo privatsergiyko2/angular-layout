@@ -1,0 +1,66 @@
+.goals {
+margin-right: 100px;
+
+
+  &__container {
+    margin-top: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 40px;
+
+  }
+
+  &__important {
+
+  }
+
+
+  &__img {
+    font-size: 600px;
+   margin-left: 200px;
+    border-radius: 50%;
+    max-width: 400px;             // обмежуємо ширину картинки
+    width: 100%;
+    height: auto;
+  }
+
+
+  &__about {
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.45;
+  }
+
+
+  &__title {
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1.45;
+  }
+
+
+  &__subtext {
+    max-width: 600px;
+
+    font-weight: 400;
+    font-size: 20px;
+
+    line-height: 155%;
+
+
+  }
+
+
+  &__learn-more {
+    color: #1254FF;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
